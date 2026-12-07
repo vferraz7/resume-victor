@@ -33,20 +33,20 @@
     }
   },
   "home": {
-    "headline": "Victor Ferraz",
+    "headline": "I'm Victor Ferraz",
     "intro": [
-      "Senior back-end engineer with 7+ years working on development, maintenance, reliability, and continuous evolution of resilient APIs and microservices for [AB InBev](#bees), [Nestlé](#connectplace-nespro), [Warner Bros. Games](#dc-legends), [Clínica Alemana](#alemanago), [Banco Mercedes-Benz](#mercedes-benz-call-center), and the [Suzano terminal](#wms-suzano-dpw) at the Port of Santos.",
+      "For more than 7 years, I've built, maintained, and evolved resilient APIs and microservices for [AB InBev](#bees), [Nestlé](#connectplace-nespro), [Warner Bros. Games](#dc-legends), [Clínica Alemana](#alemanago), [Banco Mercedes-Benz](#mercedes-benz-call-center), and the [Suzano terminal](#wms-suzano-dpw) at the Port of Santos.",
       "My experience includes supporting integrations between cloud services and established systems such as [SAP C4C CRM](#connectplace-nespro), [legacy Oracle databases](#wms-suzano-dpw), Brazil's [Portal Único Siscomex API](#cargo-control), and on-premise hospital, gaming, and foreign trade systems.",
       "Day-to-day activities also include weekly client alignments and on-site visits, alongside collaborating in English with distributed teams across the Americas."
     ],
-    "status": "Open to remote back-end roles",
+    "status": "Open to remote and hybrid roles",
     "cta_contact": "Get in touch",
     "cta_resume": "Read my résumé",
     "experience_title": "Where I've worked",
     "experience_more": "See every project",
     "contact_title": "Get in touch",
-    "contact_body": "Hiring for back-end or integration work? Email is the fastest way to reach me. I reply in English, Portuguese or Spanish.",
-    "signature": "Senior back-end and integration engineer, São Sebastião, Brazil (remote)"
+    "contact_body": "Hiring for back-end or integration work?",
+    "signature": "Senior back-end engineer, from São Sebastião-SP, Brazil"
   },
   "work": {
     "title": "Work",
@@ -65,9 +65,6 @@
     "skills_title": "Skills",
     "education_title": "Education and certification",
     "languages_title": "Languages"
-  },
-  "footer": {
-    "rights": "Built by hand. Static HTML on GitHub Pages."
   },
   "companies": [
     {

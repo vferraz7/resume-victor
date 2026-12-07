@@ -33,20 +33,20 @@
     }
   },
   "home": {
-    "headline": "Victor Ferraz",
+    "headline": "Sou Victor Ferraz",
     "intro": [
-      "Engenheiro back-end sênior com mais de 7 anos atuando no desenvolvimento, manutenção, confiabilidade e evolução contínua de APIs e microsserviços resilientes para [AB InBev](#bees), [Nestlé](#connectplace-nespro), [Warner Bros. Games](#dc-legends), [Clínica Alemana](#alemanago), [Banco Mercedes-Benz](#mercedes-benz-call-center) e o [terminal da Suzano](#wms-suzano-dpw) no Porto de Santos.",
+      "Há mais de 7 anos, construo, mantenho e evoluo APIs e microsserviços resilientes para [AB InBev](#bees), [Nestlé](#connectplace-nespro), [Warner Bros. Games](#dc-legends), [Clínica Alemana](#alemanago), [Banco Mercedes-Benz](#mercedes-benz-call-center) e o [terminal da Suzano](#wms-suzano-dpw) no Porto de Santos.",
       "Minha experiência inclui sustentar integrações entre serviços em nuvem e sistemas já estabelecidos, como [SAP C4C CRM](#connectplace-nespro), [bancos Oracle legados](#wms-suzano-dpw), a [API do Portal Único Siscomex](#cargo-control) e sistemas on-premise de hospitais, games e comércio exterior.",
       "No dia a dia, também faço alinhamentos semanais e visitas presenciais a clientes, e colaboro em inglês com times distribuídos pelas Américas."
     ],
-    "status": "Disponível para vagas back-end remotas",
+    "status": "Disponível para vagas remotas e híbridas",
     "cta_contact": "Fale comigo",
     "cta_resume": "Ver meu currículo",
     "experience_title": "Onde trabalhei",
     "experience_more": "Ver todos os projetos",
     "contact_title": "Fale comigo",
-    "contact_body": "Procurando alguém para back-end ou integrações? E-mail é o jeito mais rápido de falar comigo. Respondo em português, inglês ou espanhol.",
-    "signature": "Engenheiro back-end sênior e de integrações, São Sebastião, SP (remoto)"
+    "contact_body": "Procurando alguém para back-end ou integrações?",
+    "signature": "Engenheiro back-end sênior, de São Sebastião-SP, Brasil"
   },
   "work": {
     "title": "Trabalhos",
@@ -65,9 +65,6 @@
     "skills_title": "Competências",
     "education_title": "Formação e certificação",
     "languages_title": "Idiomas"
-  },
-  "footer": {
-    "rights": "Feito à mão. HTML estático no GitHub Pages."
   },
   "companies": [
     {

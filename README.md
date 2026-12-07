@@ -17,7 +17,7 @@ scripts/
 styles/main.css      All styles; light by default, dark via prefers-color-scheme
 assets/
   main.js            Progressive enhancement only (footer year)
-  fonts/             Geist variable, self-hosted (OFL)
+  fonts/             Roboto Condensed variable, self-hosted (OFL)
   images/            Photo and icons
   *.pdf              Résumé downloads (EN and PT)
 

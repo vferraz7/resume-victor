@@ -4,6 +4,8 @@
 // Usage: npm run build
 
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,6 +13,10 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const LANGS = ["en", "pt"];
 const PAGES = ["home", "work", "resume"];
 const PAGE_DIR = { home: "", work: "work/", resume: "resume/" };
+
+/** Short content hash appended to asset URLs, so browsers fetch a fresh copy whenever the file changes. */
+const version = (file) => createHash("sha256").update(readFileSync(join(ROOT, file))).digest("hex").slice(0, 8);
+const V = { css: version("styles/main.css"), js: version("assets/main.js") };
 
 /** Escape text for HTML element and attribute contexts. */
 const esc = (value) =>
@@ -91,8 +97,8 @@ function head(t, lang, page) {
   <link rel="icon" type="image/png" href="${root}assets/images/favicon.png">
   <link rel="apple-touch-icon" href="${root}assets/images/apple-touch-icon.png">
   <link rel="preload" href="${root}assets/fonts/roboto-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="${root}styles/main.css">
-  <script src="${root}assets/main.js" defer></script>
+  <link rel="stylesheet" href="${root}styles/main.css?v=${V.css}">
+  <script src="${root}assets/main.js?v=${V.js}" defer></script>
   ${person}
 </head>`;
 }
@@ -108,7 +114,7 @@ function header(t, lang, page) {
   <a class="skip" href="#main">${esc(t.nav.skip)}</a>
   <header class="site-header">
     <div class="shell site-header__in">
-      ${page === "home" ? "" : `<a class="wordmark" href="${to(lang, "home")}">Victor Ferraz</a>`}
+      ${page === "home" ? `<span class="wordmark wordmark--ghost" aria-hidden="true">Victor Ferraz</span>` : `<a class="wordmark" href="${to(lang, "home")}">Victor Ferraz</a>`}
       <nav class="nav" aria-label="${esc(t.nav.main)}">
         ${navLink("work")}
         ${navLink("resume")}

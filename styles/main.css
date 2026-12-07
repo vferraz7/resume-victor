@@ -98,6 +98,7 @@ time { font-variant-numeric: tabular-nums; }
 /* ---------- Header / footer ---------- */
 .site-header__in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5.5rem; }
 .wordmark { font-weight: 600; letter-spacing: 0; white-space: nowrap; text-decoration: none; padding-block: 0.5rem; }
+.wordmark--ghost { visibility: hidden; }
 .nav { display: flex; align-items: center; gap: 0.25rem; margin-left: auto; }
 .nav__link { padding: 0.65rem 0.75rem; color: var(--muted); text-decoration: none; font-size: var(--small); transition: color 200ms ease; }
 .nav__link[aria-current="page"] { color: var(--ink); }

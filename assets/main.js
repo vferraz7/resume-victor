@@ -1,0 +1,5 @@
+// Progressive enhancement only: the site works without this file.
+document.addEventListener("DOMContentLoaded", () => {
+  const year = document.querySelector("[data-year]");
+  if (year) year.textContent = String(new Date().getFullYear());
+});

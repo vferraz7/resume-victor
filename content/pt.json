@@ -1,0 +1,412 @@
+{
+  "lang": "pt-BR",
+  "locale": "pt_BR",
+  "prefix": "pt/",
+  "site": {
+    "name": "Victor Ferraz",
+    "email": "victor@vferraz.me",
+    "linkedin": "https://www.linkedin.com/in/vferraz7/",
+    "github": "https://github.com/vferraz7",
+    "url": "https://vferraz.me"
+  },
+  "nav": {
+    "home": "Início",
+    "work": "Trabalhos",
+    "resume": "Currículo",
+    "contact": "Contato",
+    "main": "Principal",
+    "language": "Idioma",
+    "skip": "Pular para o conteúdo"
+  },
+  "meta": {
+    "home": {
+      "title": "Victor Ferraz | Engenheiro back-end sênior e de integrações",
+      "description": "Engenheiro back-end sênior com mais de 7 anos construindo e mantendo APIs e microsserviços resilientes que conectam serviços em nuvem a sistemas corporativos. Node.js, TypeScript, NestJS, .NET, AWS, Azure."
+    },
+    "work": {
+      "title": "Trabalhos | Victor Ferraz",
+      "description": "Todos os projetos de Victor Ferraz: BEES da AB InBev, ConnectPlace da Nestlé, Clínica Alemana, Warner Bros. Games, DHL e sistemas portuários, de comércio exterior e bancários no Brasil."
+    },
+    "resume": {
+      "title": "Currículo | Victor Ferraz",
+      "description": "Currículo de Victor Ferraz, engenheiro back-end sênior e de integrações. Experiência, competências, formação e idiomas, com download em PDF."
+    }
+  },
+  "home": {
+    "headline": "Victor Ferraz",
+    "intro": [
+      "Engenheiro back-end sênior com mais de 7 anos atuando no desenvolvimento, manutenção, confiabilidade e evolução contínua de APIs e microsserviços resilientes para [AB InBev](#bees), [Nestlé](#connectplace-nespro), [Warner Bros. Games](#dc-legends), [Clínica Alemana](#alemanago), [Banco Mercedes-Benz](#mercedes-benz-call-center) e o [terminal da Suzano](#wms-suzano-dpw) no Porto de Santos.",
+      "Minha experiência inclui sustentar integrações entre serviços em nuvem e sistemas já estabelecidos, como [SAP C4C CRM](#connectplace-nespro), [bancos Oracle legados](#wms-suzano-dpw), a [API do Portal Único Siscomex](#cargo-control) e sistemas on-premise de hospitais, games e comércio exterior.",
+      "No dia a dia, também faço alinhamentos semanais e visitas presenciais a clientes, e colaboro em inglês com times distribuídos pelas Américas."
+    ],
+    "status": "Disponível para vagas back-end remotas",
+    "cta_contact": "Fale comigo",
+    "cta_resume": "Ver meu currículo",
+    "experience_title": "Onde trabalhei",
+    "experience_more": "Ver todos os projetos",
+    "contact_title": "Fale comigo",
+    "contact_body": "Procurando alguém para back-end ou integrações? E-mail é o jeito mais rápido de falar comigo. Respondo em português, inglês ou espanhol.",
+    "signature": "Engenheiro back-end sênior e de integrações, São Sebastião, SP (remoto)"
+  },
+  "work": {
+    "title": "Trabalhos",
+    "intro": "Todos os projetos em que trabalhei diretamente, do mais recente ao mais antigo. Os números de clientes vêm de fontes públicas.",
+    "stack": "Stack"
+  },
+  "resume": {
+    "title": "Currículo",
+    "summary_title": "Resumo",
+    "summary": "Engenheiro back-end sênior com mais de 7 anos atuando no desenvolvimento, manutenção, confiabilidade e evolução contínua de APIs e microsserviços resilientes para AB InBev, Nestlé, Warner Bros. Games, Clínica Alemana, Banco Mercedes-Benz e o terminal da Suzano no Porto de Santos. Minha experiência inclui sustentar integrações entre serviços em nuvem e sistemas já estabelecidos, como SAP C4C CRM, bancos Oracle legados, a API do Portal Único Siscomex e sistemas on-premise de hospitais, games e comércio exterior. No dia a dia, também faço alinhamentos semanais e visitas presenciais a clientes, e colaboro em inglês com times distribuídos pelas Américas.",
+    "download": "Baixar PDF",
+    "pdf": "assets/Victor_Ferraz_CV_PT.pdf",
+    "experience_title": "Experiência",
+    "clients": "Clientes",
+    "details": "Detalhes dos projetos",
+    "skills_title": "Competências",
+    "education_title": "Formação e certificação",
+    "languages_title": "Idiomas"
+  },
+  "footer": {
+    "rights": "Feito à mão. HTML estático no GitHub Pages."
+  },
+  "companies": [
+    {
+      "name": "CI&T",
+      "role": "Engenheiro de Software",
+      "dates": "mai 2024 – abr 2026",
+      "place": "Remoto, Brasil",
+      "intro": "Engenheiro back-end em duas plataformas globais de bens de consumo, trabalhando em inglês com times Scrum de toda a América Latina. Usei IA no dia a dia (CI&T Flow, ChatGPT, Claude) para escrever testes em Jest, revisar e refatorar código, investigar incidentes por logs e documentar integrações. Mentorei 10 engenheiros no programa NextGen da CI&T, em código limpo, design de APIs e testes unitários.",
+      "projects": [
+        {
+          "name": "BEES",
+          "client": "AB InBev",
+          "about": "Plataforma B2B de pedidos da AB InBev, com cerca de 3,9 milhões de usuários ativos por mês em 28 mercados (AB InBev, 3º tri 2024). Atuei em serviços para Brasil, México e Chile.",
+          "did": [
+            "Desenvolvi e mantive microsserviços em Node.js e TypeScript com Fastify, com foco em performance.",
+            "Rastreei gargalos de concorrência com tracing distribuído e telemetria em picos de vendas e os corrigi, em serviços com SLA interno de 99,9% de disponibilidade.",
+            "Rodei os serviços em Docker sobre Kubernetes, com MongoDB e CosmosDB."
+          ],
+          "stack": [
+            "Node.js",
+            "TypeScript",
+            "Fastify",
+            "MongoDB",
+            "Azure CosmosDB",
+            "Docker",
+            "Kubernetes (AKS)",
+            "Grafana",
+            "DataDog",
+            "tracing distribuído",
+            "Jest"
+          ],
+          "dates": "mai 2024 – jan 2025",
+          "id": "bees"
+        },
+        {
+          "name": "ConnectPlace NESPRO",
+          "client": "Nestlé",
+          "about": "Plataforma da Nestlé para gestão de vendedores e técnicos em campo. Depois do Brasil, expandiu para México, Chile e América Central.",
+          "did": [
+            "Mantive e evoluí as integrações corporativas da plataforma: atualizei os dados trocados com o SAP C4C CRM, que faz o papel de proxy de toda interação entre a aplicação e o SAP interno da Nestlé, e cuidei de monitoramento, sustentação e suporte.",
+            "Migrei a integração com a Solver, serviço que fornece as rotas do dia para técnicos e vendedores, para os novos endpoints do fornecedor, seguindo os padrões de comunicação já existentes.",
+            "Escalei os serviços para a expansão regional, com deploys pelo Azure Pipelines e gestão de mudanças no ServiceNow."
+          ],
+          "stack": [
+            "NestJS",
+            "Node.js",
+            "TypeScript",
+            "MongoDB",
+            "Azure CosmosDB",
+            "Docker",
+            "Kubernetes",
+            "SAP C4C CRM",
+            "Azure Pipelines",
+            "ServiceNow",
+            "tracing distribuído"
+          ],
+          "dates": "fev 2025 – abr 2026",
+          "id": "connectplace-nespro"
+        }
+      ],
+      "id": "ci-t",
+      "clients": "AB InBev (BEES), Nestlé (ConnectPlace NESPRO)"
+    },
+    {
+      "name": "Globant",
+      "role": "Engenheiro de Software (Semi-Senior)",
+      "dates": "fev 2022 – nov 2023",
+      "place": "Remoto, Brasil",
+      "intro": "Backend para clientes no Chile e nos Estados Unidos, com alinhamentos técnicos semanais direto com os stakeholders do cliente e documentação de APIs em inglês.",
+      "projects": [
+        {
+          "name": "AlemanaGO",
+          "client": "Clínica Alemana, Santiago, Chile",
+          "about": "Serviço de telemedicina da Clínica Alemana: consultas online, agendamento, pagamento via Webpay, receitas e pedidos de exame eletrônicos.",
+          "did": [
+            "Construí microsserviços serverless que conectam os sistemas on-premise da clínica à AWS.",
+            "Escrevi APIs GraphQL para prontuários e transações de pagamento via Webpay, com tracing distribuído entre os serviços.",
+            "Cobri os serviços com testes unitários em Jest e os monitorei no CloudWatch, num time com argentinos, brasileiros, chilenos, mexicanos e peruanos.",
+            "Acompanhei a análise e elaboração de requisitos junto ao cliente, revisei pull requests e mantive a documentação do projeto."
+          ],
+          "stack": [
+            "Node.js",
+            "JavaScript",
+            "GraphQL",
+            "Serverless Framework",
+            "AWS Lambda",
+            "API Gateway",
+            "DynamoDB",
+            "SQS",
+            "SNS",
+            "S3",
+            "CloudWatch",
+            "Docker",
+            "Jenkins",
+            "Jest"
+          ],
+          "id": "alemanago"
+        },
+        {
+          "name": "DC Legends",
+          "client": "Warner Bros. Games",
+          "about": "RPG mobile de batalhas por turnos com heróis e vilões da DC. Ficou no ar por sete anos e foi encerrado em outubro de 2023.",
+          "did": [
+            "Mantive o jogo no ar para milhares de jogadores simultâneos até o encerramento, cuidando da lógica do servidor e dos recursos de nuvem em produção (EC2, S3, DynamoDB, MongoDB).",
+            "Mantive a automação de deploy no Jenkins e acompanhei a saúde do jogo no DataDog e no CloudWatch.",
+            "Integrei o trabalho do time ao ambiente on-premise do cliente via Perforce P4.",
+            "Integrei novas funcionalidades e fiz reuniões semanais direto com o cliente, além das dailies Scrum com o time interno."
+          ],
+          "stack": [
+            "Node.js",
+            "AWS EC2",
+            "S3",
+            "DynamoDB",
+            "MongoDB",
+            "Docker",
+            "Jenkins",
+            "Jest",
+            "DataDog",
+            "CloudWatch",
+            "Perforce"
+          ],
+          "id": "dc-legends"
+        },
+        {
+          "name": "DHL Express locations",
+          "client": "DHL, Arizona, Estados Unidos",
+          "about": "Sistema interno para gerenciar os pontos de coleta e entrega de encomendas no Arizona.",
+          "did": [
+            "Corrigi bugs e mantive serviços backend em Node.js e Express, usando tracing distribuído para localizar falhas.",
+            "Dei suporte direto aos usuários internos em incidentes e mantive a documentação técnica atualizada."
+          ],
+          "stack": [
+            "Node.js",
+            "Express.js",
+            "Angular 6",
+            "Docker",
+            "GitLab"
+          ],
+          "id": "dhl-express-locations"
+        }
+      ],
+      "id": "globant",
+      "clients": "Clínica Alemana (Chile), Warner Bros. Games, DHL Express (EUA)"
+    },
+    {
+      "name": "ModalGR",
+      "role": "Desenvolvedor de Software",
+      "dates": "jul 2019 – ago 2021",
+      "place": "Santos, SP",
+      "intro": "Sistemas de logística portuária, comércio exterior, armazéns e bancos em Node.js e .NET Core, incluindo a manutenção de sistemas legados em produção. Clientes: Cargo Control, DP World (terminal de celulose da Suzano), terminais TES e TEAG, Banco Mercedes-Benz, Techna Engenharia e iDelas.",
+      "projects": [
+        {
+          "name": "ADE-02",
+          "client": "Produto da ModalGR",
+          "about": "MVP de conformidade aduaneira e rastreabilidade, construído em torno do ato regulatório aduaneiro ADE 02.",
+          "did": [
+            "Entrevistei stakeholders para mapear e documentar as funcionalidades prioritárias do MVP, e modelei o banco de dados.",
+            "Projetei e construí toda a API backend do zero, com Clean Architecture e SOLID.",
+            "Validei entradas e saídas com DTOs e construí a camada de persistência com repositórios, usando inversão de dependência.",
+            "Fiz o frontend web por iniciativa própria; ele foi apresentado à diretoria junto com o MVP.",
+            "Escrevi testes unitários, documentei a API no Swagger e fiz reuniões diárias com a equipe de negócios.",
+            "Fiz testes de aceitação com usuários finais e ajustei o produto a partir do feedback.",
+            "A diretoria aprovou o MVP. Depois, a ModalGR se dividiu em duas empresas, e uma delas criou o Portal ADE, produto cuja ideia inicial veio deste MVP."
+          ],
+          "stack": [
+            "Node.js",
+            "TypeScript",
+            "Express.js",
+            "Sequelize",
+            "PostgreSQL",
+            "Swagger",
+            "Git",
+            "GitLab"
+          ],
+          "id": "ade-02"
+        },
+        {
+          "name": "WMS Suzano DPW",
+          "client": "DP World, terminal de celulose da Suzano",
+          "about": "Sistema de gerenciamento de armazém do terminal de celulose da Suzano no Porto de Santos, rastreando a celulose dos produtores até o embarque. Depois virou o HX TOS Celulose.",
+          "did": [
+            "Estendi serviços REST em C# e .NET Core sobre um banco Oracle legado, usando Dapper.",
+            "Fiz telas em Angular para a operação do terminal e documentei as APIs no Swagger.",
+            "Trabalhei com GitFlow no GitLab num time Scrum, dos requisitos à produção.",
+            "Analisei requisitos junto ao time de gerência de produtos.",
+            "Criei endpoints de relatório para a equipe de auditoria do terminal, com saída consolidada em JSON e Excel a partir de queries Dapper no Oracle.",
+            "Criei telas internas para a equipe técnica acompanhar erros de integração a partir dos logs.",
+            "Fiz a triagem dos bugs abertos pelo QA: reproduzi cada falha com Postman e isolei se a causa estava no frontend, no backend ou no banco."
+          ],
+          "stack": [
+            ".NET Core",
+            "C#",
+            "Dapper",
+            "Entity Framework",
+            "Oracle DB",
+            "Angular 2",
+            "Azure",
+            "Postman",
+            "SASS/SCSS"
+          ],
+          "id": "wms-suzano-dpw"
+        },
+        {
+          "name": "TES / TEAG",
+          "client": "Terminais portuários de Santos e Guarujá",
+          "about": "Sistema de alertas para terminais portuários, disparados por condições climáticas e pela aproximação de navios em alta velocidade, ambos monitorados por satélite.",
+          "did": [
+            "Mantive este sistema legado rodando em produção: cuidei dos serviços backend e corrigi bugs do frontend num time de dois desenvolvedores, sem QA.",
+            "Fiz testes exploratórios e reuniões mensais com o cliente para transformar feedback em requisitos."
+          ],
+          "stack": [
+            ".NET Core",
+            "Entity Framework",
+            "Angular 2",
+            "PostgreSQL",
+            "Azure"
+          ],
+          "id": "tes-teag"
+        },
+        {
+          "name": "Plataforma de call center",
+          "client": "Banco Mercedes-Benz",
+          "about": "A plataforma usada pelos operadores do call center do banco.",
+          "did": [
+            "Construí a interface em Angular e Angular Material com componentes reutilizáveis.",
+            "Implementei single sign-on para identificar cada operador e integrei com o software on-premise do banco.",
+            "Fiz reuniões diárias com o cliente para manter as telas alinhadas à necessidade dos operadores.",
+            "Colaborei na criação do layout e na documentação do projeto."
+          ],
+          "stack": [
+            "Angular 2",
+            "Angular Material",
+            "SSO"
+          ],
+          "id": "mercedes-benz-call-center"
+        },
+        {
+          "name": "Cargo Control",
+          "client": "Grupo Cargo Control",
+          "about": "Sistema de gestão de exportação: logística, controle de peso e certificação de algodão.",
+          "did": [
+            "Eliminei a digitação manual e a necessidade de entrar no portal do governo para iniciar e acompanhar cada processo, integrando o backend à API do Portal Único Siscomex, com lógica de retry HTTP.",
+            "Fui o único desenvolvedor backend por seis meses, responsável por code review e suporte em produção.",
+            "Trabalhei no escritório do cliente para entregar funcionalidades como a comunicação com o Siscomex.",
+            "Mantive o código existente e a documentação do projeto, em colaboração com a equipe de testes."
+          ],
+          "stack": [
+            ".NET Core",
+            "Entity Framework",
+            "Angular",
+            "PostgreSQL",
+            "Azure DevOps"
+          ],
+          "id": "cargo-control"
+        },
+        {
+          "name": "Techna",
+          "client": "Techna Engenharia",
+          "about": "MVP de gestão de projetos para escritórios de arquitetura: coordenação de tarefas, equipes e orçamento.",
+          "did": [
+            "Levei o MVP à aprovação do cliente: levantei requisitos, construí a API REST e fiz o deploy no Heroku.",
+            "Revisei pull requests e fiz testes exploratórios com o QA até a aprovação do cliente."
+          ],
+          "stack": [
+            "Node.js",
+            "Express.js",
+            "Sequelize",
+            "PostgreSQL",
+            "Heroku"
+          ],
+          "id": "techna"
+        },
+        {
+          "name": "iDelas",
+          "client": "iDelas",
+          "about": "Plataforma de gestão financeira para mulheres empreendedoras: precificação, fluxo de caixa, cobranças e contabilidade simplificada, de forma gamificada.",
+          "did": [
+            "Desenvolvi funcionalidades de backend e refatorei o código legado da plataforma para ganhar performance.",
+            "Revisei pull requests e mantive a documentação técnica atualizada."
+          ],
+          "stack": [
+            ".NET Core",
+            "Entity Framework",
+            "PostgreSQL",
+            "Azure"
+          ],
+          "id": "idelas"
+        }
+      ],
+      "id": "modalgr",
+      "clients": "Cargo Control, DP World (terminal de celulose da Suzano), terminais TES e TEAG, Banco Mercedes-Benz, Techna Engenharia, iDelas"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Linguagens e frameworks",
+      "items": "Node.js, TypeScript, JavaScript, NestJS, Fastify, Express.js, C# e .NET Core, Angular, SASS/SCSS"
+    },
+    {
+      "group": "Integração e arquitetura",
+      "items": "APIs REST e GraphQL, API Gateway, microsserviços, serverless, mensageria orientada a eventos, SAP C4C CRM, Siscomex, sistemas legados, Clean Architecture, SOLID"
+    },
+    {
+      "group": "Dados e mensageria",
+      "items": "MongoDB, Azure CosmosDB, AWS DynamoDB, PostgreSQL, Oracle DB, AWS SQS e SNS, Sequelize, Entity Framework, Dapper"
+    },
+    {
+      "group": "Nuvem e DevOps",
+      "items": "AWS (Lambda, API Gateway, S3, EC2, CloudWatch), Azure, Docker, Kubernetes (AKS), CI/CD com Jenkins e Azure Pipelines, ServiceNow, Git"
+    },
+    {
+      "group": "Qualidade e observabilidade",
+      "items": "Testes unitários com Jest, xUnit, NUnit e Moq, Postman, code review, tracing distribuído, DataDog, Grafana, AWS CloudWatch, desenvolvimento assistido por IA (CI&T Flow, ChatGPT, Claude), Scrum"
+    }
+  ],
+  "education": [
+    {
+      "title": "Google AI Professional Specialization",
+      "where": "Google e Coursera, 2026",
+      "note": "Sete cursos: fundamentos de IA, criação de apps, análise de dados, pesquisa, planejamento, escrita e criação de conteúdo."
+    },
+    {
+      "title": "Tecnólogo em Sistemas para Internet",
+      "where": "Fatec Baixada Santista Rubens Lara, 2017 – 2020",
+      "note": "São Paulo, Brasil."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Português",
+      "level": "Nativo"
+    },
+    {
+      "name": "Inglês",
+      "level": "Intermediário superior (B2), usado no dia a dia com times internacionais"
+    },
+    {
+      "name": "Espanhol",
+      "level": "Intermediário"
+    }
+  ]
+}

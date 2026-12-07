@@ -1,0 +1,14 @@
+{
+  "name": "vferraz.me",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Personal site of Victor Ferraz. Static HTML generated from JSON content, served by GitHub Pages from the main branch.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "npx --yes serve ."
+  }
+}

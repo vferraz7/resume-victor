@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trabalhos | Victor Ferraz</title>
+  <meta name="description" content="Todos os projetos de Victor Ferraz: BEES da AB InBev, ConnectPlace da Nestlé, Clínica Alemana, Warner Bros. Games, DHL e sistemas portuários, de comércio exterior e bancários no Brasil.">
+  <link rel="canonical" href="https://vferraz.me/pt/work/">
+  <link rel="alternate" hreflang="en" href="https://vferraz.me/work/">
+  <link rel="alternate" hreflang="pt-BR" href="https://vferraz.me/pt/work/">
+  <link rel="alternate" hreflang="x-default" href="https://vferraz.me/work/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0f10" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Trabalhos | Victor Ferraz">
+  <meta property="og:description" content="Todos os projetos de Victor Ferraz: BEES da AB InBev, ConnectPlace da Nestlé, Clínica Alemana, Warner Bros. Games, DHL e sistemas portuários, de comércio exterior e bancários no Brasil.">
+  <meta property="og:url" content="https://vferraz.me/pt/work/">
+  <meta property="og:image" content="https://vferraz.me/assets/images/victor-ferraz.png">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" type="image/png" href="../../assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+  <link rel="preload" href="../../assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../styles/main.css">
+  <script src="../../assets/main.js" defer></script>
+  
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell site-header__in">
+      <a class="wordmark" href="../../pt/index.html">Victor Ferraz</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__link" href="../../pt/work/index.html" aria-current="page">Trabalhos</a>
+        <a class="nav__link" href="../../pt/resume/index.html">Currículo</a>
+        <span class="lang" role="group" aria-label="Idioma">
+          <a class="lang__opt" href="../../work/index.html" hreflang="en" lang="en">EN</a>
+          <a class="lang__opt" href="../../pt/work/index.html" hreflang="pt-BR" lang="pt-BR" aria-current="true">PT</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-head shell" aria-labelledby="page-title">
+      <h1 id="page-title" class="page-head__title">Trabalhos</h1>
+      <p class="page-head__intro">Todos os projetos em que trabalhei diretamente, do mais recente ao mais antigo. Os números de clientes vêm de fontes públicas.</p>
+    </section>
+    <div class="shell shell--wide">
+      <section class="company" id="ci-t" aria-labelledby="ci-t-title">
+        <header class="company__head">
+          <h2 id="ci-t-title" class="company__name">CI&amp;T</h2>
+          <p class="company__role">Engenheiro de Software</p>
+          <p class="company__meta"><time>mai 2024 – abr 2026</time><span>Remoto, Brasil</span></p>
+          <p class="company__intro">Engenheiro back-end em duas plataformas globais de bens de consumo, trabalhando em inglês com times Scrum de toda a América Latina. Usei IA no dia a dia (CI&amp;T Flow, ChatGPT, Claude) para escrever testes em Jest, revisar e refatorar código, investigar incidentes por logs e documentar integrações. Mentorei 10 engenheiros no programa NextGen da CI&amp;T, em código limpo, design de APIs e testes unitários.</p>
+        </header>
+        <div class="company__cases">
+          <article class="case" id="bees">
+            <header class="case__head">
+              <h3 class="case__name">BEES</h3>
+              <p class="case__meta"><span>AB InBev</span><time>mai 2024 – jan 2025</time></p>
+            </header>
+            <p class="case__about">Plataforma B2B de pedidos da AB InBev, com cerca de 3,9 milhões de usuários ativos por mês em 28 mercados (AB InBev, 3º tri 2024). Atuei em serviços para Brasil, México e Chile.</p>
+            <ul class="case__did"><li>Desenvolvi e mantive microsserviços em Node.js e TypeScript com Fastify, com foco em performance.</li><li>Rastreei gargalos de concorrência com tracing distribuído e telemetria em picos de vendas e os corrigi, em serviços com SLA interno de 99,9% de disponibilidade.</li><li>Rodei os serviços em Docker sobre Kubernetes, com MongoDB e CosmosDB.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Node.js</span><span>TypeScript</span><span>Fastify</span><span>MongoDB</span><span>Azure CosmosDB</span><span>Docker</span><span>Kubernetes (AKS)</span><span>Grafana</span><span>DataDog</span><span>tracing distribuído</span><span>Jest</span></p>
+          </article>
+          <article class="case" id="connectplace-nespro">
+            <header class="case__head">
+              <h3 class="case__name">ConnectPlace NESPRO</h3>
+              <p class="case__meta"><span>Nestlé</span><time>fev 2025 – abr 2026</time></p>
+            </header>
+            <p class="case__about">Plataforma da Nestlé para gestão de vendedores e técnicos em campo. Depois do Brasil, expandiu para México, Chile e América Central.</p>
+            <ul class="case__did"><li>Mantive e evoluí as integrações corporativas da plataforma: atualizei os dados trocados com o SAP C4C CRM, que faz o papel de proxy de toda interação entre a aplicação e o SAP interno da Nestlé, e cuidei de monitoramento, sustentação e suporte.</li><li>Migrei a integração com a Solver, serviço que fornece as rotas do dia para técnicos e vendedores, para os novos endpoints do fornecedor, seguindo os padrões de comunicação já existentes.</li><li>Escalei os serviços para a expansão regional, com deploys pelo Azure Pipelines e gestão de mudanças no ServiceNow.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>NestJS</span><span>Node.js</span><span>TypeScript</span><span>MongoDB</span><span>Azure CosmosDB</span><span>Docker</span><span>Kubernetes</span><span>SAP C4C CRM</span><span>Azure Pipelines</span><span>ServiceNow</span><span>tracing distribuído</span></p>
+          </article>
+        </div>
+      </section>
+      <section class="company" id="globant" aria-labelledby="globant-title">
+        <header class="company__head">
+          <h2 id="globant-title" class="company__name">Globant</h2>
+          <p class="company__role">Engenheiro de Software (Semi-Senior)</p>
+          <p class="company__meta"><time>fev 2022 – nov 2023</time><span>Remoto, Brasil</span></p>
+          <p class="company__intro">Backend para clientes no Chile e nos Estados Unidos, com alinhamentos técnicos semanais direto com os stakeholders do cliente e documentação de APIs em inglês.</p>
+        </header>
+        <div class="company__cases">
+          <article class="case" id="alemanago">
+            <header class="case__head">
+              <h3 class="case__name">AlemanaGO</h3>
+              <p class="case__meta"><span>Clínica Alemana, Santiago, Chile</span></p>
+            </header>
+            <p class="case__about">Serviço de telemedicina da Clínica Alemana: consultas online, agendamento, pagamento via Webpay, receitas e pedidos de exame eletrônicos.</p>
+            <ul class="case__did"><li>Construí microsserviços serverless que conectam os sistemas on-premise da clínica à AWS.</li><li>Escrevi APIs GraphQL para prontuários e transações de pagamento via Webpay, com tracing distribuído entre os serviços.</li><li>Cobri os serviços com testes unitários em Jest e os monitorei no CloudWatch, num time com argentinos, brasileiros, chilenos, mexicanos e peruanos.</li><li>Acompanhei a análise e elaboração de requisitos junto ao cliente, revisei pull requests e mantive a documentação do projeto.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Node.js</span><span>JavaScript</span><span>GraphQL</span><span>Serverless Framework</span><span>AWS Lambda</span><span>API Gateway</span><span>DynamoDB</span><span>SQS</span><span>SNS</span><span>S3</span><span>CloudWatch</span><span>Docker</span><span>Jenkins</span><span>Jest</span></p>
+          </article>
+          <article class="case" id="dc-legends">
+            <header class="case__head">
+              <h3 class="case__name">DC Legends</h3>
+              <p class="case__meta"><span>Warner Bros. Games</span></p>
+            </header>
+            <p class="case__about">RPG mobile de batalhas por turnos com heróis e vilões da DC. Ficou no ar por sete anos e foi encerrado em outubro de 2023.</p>
+            <ul class="case__did"><li>Mantive o jogo no ar para milhares de jogadores simultâneos até o encerramento, cuidando da lógica do servidor e dos recursos de nuvem em produção (EC2, S3, DynamoDB, MongoDB).</li><li>Mantive a automação de deploy no Jenkins e acompanhei a saúde do jogo no DataDog e no CloudWatch.</li><li>Integrei o trabalho do time ao ambiente on-premise do cliente via Perforce P4.</li><li>Integrei novas funcionalidades e fiz reuniões semanais direto com o cliente, além das dailies Scrum com o time interno.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Node.js</span><span>AWS EC2</span><span>S3</span><span>DynamoDB</span><span>MongoDB</span><span>Docker</span><span>Jenkins</span><span>Jest</span><span>DataDog</span><span>CloudWatch</span><span>Perforce</span></p>
+          </article>
+          <article class="case" id="dhl-express-locations">
+            <header class="case__head">
+              <h3 class="case__name">DHL Express locations</h3>
+              <p class="case__meta"><span>DHL, Arizona, Estados Unidos</span></p>
+            </header>
+            <p class="case__about">Sistema interno para gerenciar os pontos de coleta e entrega de encomendas no Arizona.</p>
+            <ul class="case__did"><li>Corrigi bugs e mantive serviços backend em Node.js e Express, usando tracing distribuído para localizar falhas.</li><li>Dei suporte direto aos usuários internos em incidentes e mantive a documentação técnica atualizada.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Node.js</span><span>Express.js</span><span>Angular 6</span><span>Docker</span><span>GitLab</span></p>
+          </article>
+        </div>
+      </section>
+      <section class="company" id="modalgr" aria-labelledby="modalgr-title">
+        <header class="company__head">
+          <h2 id="modalgr-title" class="company__name">ModalGR</h2>
+          <p class="company__role">Desenvolvedor de Software</p>
+          <p class="company__meta"><time>jul 2019 – ago 2021</time><span>Santos, SP</span></p>
+          <p class="company__intro">Sistemas de logística portuária, comércio exterior, armazéns e bancos em Node.js e .NET Core, incluindo a manutenção de sistemas legados em produção. Clientes: Cargo Control, DP World (terminal de celulose da Suzano), terminais TES e TEAG, Banco Mercedes-Benz, Techna Engenharia e iDelas.</p>
+        </header>
+        <div class="company__cases">
+          <article class="case" id="ade-02">
+            <header class="case__head">
+              <h3 class="case__name">ADE-02</h3>
+              <p class="case__meta"><span>Produto da ModalGR</span></p>
+            </header>
+            <p class="case__about">MVP de conformidade aduaneira e rastreabilidade, construído em torno do ato regulatório aduaneiro ADE 02.</p>
+            <ul class="case__did"><li>Entrevistei stakeholders para mapear e documentar as funcionalidades prioritárias do MVP, e modelei o banco de dados.</li><li>Projetei e construí toda a API backend do zero, com Clean Architecture e SOLID.</li><li>Validei entradas e saídas com DTOs e construí a camada de persistência com repositórios, usando inversão de dependência.</li><li>Fiz o frontend web por iniciativa própria; ele foi apresentado à diretoria junto com o MVP.</li><li>Escrevi testes unitários, documentei a API no Swagger e fiz reuniões diárias com a equipe de negócios.</li><li>Fiz testes de aceitação com usuários finais e ajustei o produto a partir do feedback.</li><li>A diretoria aprovou o MVP. Depois, a ModalGR se dividiu em duas empresas, e uma delas criou o Portal ADE, produto cuja ideia inicial veio deste MVP.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Node.js</span><span>TypeScript</span><span>Express.js</span><span>Sequelize</span><span>PostgreSQL</span><span>Swagger</span><span>Git</span><span>GitLab</span></p>
+          </article>
+          <article class="case" id="wms-suzano-dpw">
+            <header class="case__head">
+              <h3 class="case__name">WMS Suzano DPW</h3>
+              <p class="case__meta"><span>DP World, terminal de celulose da Suzano</span></p>
+            </header>
+            <p class="case__about">Sistema de gerenciamento de armazém do terminal de celulose da Suzano no Porto de Santos, rastreando a celulose dos produtores até o embarque. Depois virou o HX TOS Celulose.</p>
+            <ul class="case__did"><li>Estendi serviços REST em C# e .NET Core sobre um banco Oracle legado, usando Dapper.</li><li>Fiz telas em Angular para a operação do terminal e documentei as APIs no Swagger.</li><li>Trabalhei com GitFlow no GitLab num time Scrum, dos requisitos à produção.</li><li>Analisei requisitos junto ao time de gerência de produtos.</li><li>Criei endpoints de relatório para a equipe de auditoria do terminal, com saída consolidada em JSON e Excel a partir de queries Dapper no Oracle.</li><li>Criei telas internas para a equipe técnica acompanhar erros de integração a partir dos logs.</li><li>Fiz a triagem dos bugs abertos pelo QA: reproduzi cada falha com Postman e isolei se a causa estava no frontend, no backend ou no banco.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>.NET Core</span><span>C#</span><span>Dapper</span><span>Entity Framework</span><span>Oracle DB</span><span>Angular 2</span><span>Azure</span><span>Postman</span><span>SASS/SCSS</span></p>
+          </article>
+          <article class="case" id="tes-teag">
+            <header class="case__head">
+              <h3 class="case__name">TES / TEAG</h3>
+              <p class="case__meta"><span>Terminais portuários de Santos e Guarujá</span></p>
+            </header>
+            <p class="case__about">Sistema de alertas para terminais portuários, disparados por condições climáticas e pela aproximação de navios em alta velocidade, ambos monitorados por satélite.</p>
+            <ul class="case__did"><li>Mantive este sistema legado rodando em produção: cuidei dos serviços backend e corrigi bugs do frontend num time de dois desenvolvedores, sem QA.</li><li>Fiz testes exploratórios e reuniões mensais com o cliente para transformar feedback em requisitos.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>.NET Core</span><span>Entity Framework</span><span>Angular 2</span><span>PostgreSQL</span><span>Azure</span></p>
+          </article>
+          <article class="case" id="mercedes-benz-call-center">
+            <header class="case__head">
+              <h3 class="case__name">Plataforma de call center</h3>
+              <p class="case__meta"><span>Banco Mercedes-Benz</span></p>
+            </header>
+            <p class="case__about">A plataforma usada pelos operadores do call center do banco.</p>
+            <ul class="case__did"><li>Construí a interface em Angular e Angular Material com componentes reutilizáveis.</li><li>Implementei single sign-on para identificar cada operador e integrei com o software on-premise do banco.</li><li>Fiz reuniões diárias com o cliente para manter as telas alinhadas à necessidade dos operadores.</li><li>Colaborei na criação do layout e na documentação do projeto.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Angular 2</span><span>Angular Material</span><span>SSO</span></p>
+          </article>
+          <article class="case" id="cargo-control">
+            <header class="case__head">
+              <h3 class="case__name">Cargo Control</h3>
+              <p class="case__meta"><span>Grupo Cargo Control</span></p>
+            </header>
+            <p class="case__about">Sistema de gestão de exportação: logística, controle de peso e certificação de algodão.</p>
+            <ul class="case__did"><li>Eliminei a digitação manual e a necessidade de entrar no portal do governo para iniciar e acompanhar cada processo, integrando o backend à API do Portal Único Siscomex, com lógica de retry HTTP.</li><li>Fui o único desenvolvedor backend por seis meses, responsável por code review e suporte em produção.</li><li>Trabalhei no escritório do cliente para entregar funcionalidades como a comunicação com o Siscomex.</li><li>Mantive o código existente e a documentação do projeto, em colaboração com a equipe de testes.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>.NET Core</span><span>Entity Framework</span><span>Angular</span><span>PostgreSQL</span><span>Azure DevOps</span></p>
+          </article>
+          <article class="case" id="techna">
+            <header class="case__head">
+              <h3 class="case__name">Techna</h3>
+              <p class="case__meta"><span>Techna Engenharia</span></p>
+            </header>
+            <p class="case__about">MVP de gestão de projetos para escritórios de arquitetura: coordenação de tarefas, equipes e orçamento.</p>
+            <ul class="case__did"><li>Levei o MVP à aprovação do cliente: levantei requisitos, construí a API REST e fiz o deploy no Heroku.</li><li>Revisei pull requests e fiz testes exploratórios com o QA até a aprovação do cliente.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>Node.js</span><span>Express.js</span><span>Sequelize</span><span>PostgreSQL</span><span>Heroku</span></p>
+          </article>
+          <article class="case" id="idelas">
+            <header class="case__head">
+              <h3 class="case__name">iDelas</h3>
+              <p class="case__meta"><span>iDelas</span></p>
+            </header>
+            <p class="case__about">Plataforma de gestão financeira para mulheres empreendedoras: precificação, fluxo de caixa, cobranças e contabilidade simplificada, de forma gamificada.</p>
+            <ul class="case__did"><li>Desenvolvi funcionalidades de backend e refatorei o código legado da plataforma para ganhar performance.</li><li>Revisei pull requests e mantive a documentação técnica atualizada.</li></ul>
+            <p class="case__stack"><span class="sr-only">Stack: </span><span>.NET Core</span><span>Entity Framework</span><span>PostgreSQL</span><span>Azure</span></p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell site-footer__in">
+      <p>&copy; <span data-year>2026</span> Victor Ferraz. Feito à mão. HTML estático no GitHub Pages.</p>
+      <nav class="site-footer__links" aria-label="Footer">
+        <a href="../../pt/work/index.html">Trabalhos</a>
+        <a href="../../pt/resume/index.html">Currículo</a>
+        <a href="https://www.linkedin.com/in/vferraz7/" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://github.com/vferraz7" rel="me noopener" target="_blank">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
